@@ -4,16 +4,12 @@
 .. currentmodule:: warp.fem
 
 .. autoclass:: Tetmesh
-
    
-   .. automethod:: __init__
-
    
    .. rubric:: Methods
 
    .. autosummary::
    
-      ~Tetmesh.__init__
       ~Tetmesh.boundary_side_count
       ~Tetmesh.build_bvh
       ~Tetmesh.bvh_id
@@ -33,6 +29,7 @@
       ~Tetmesh.reference_side
       ~Tetmesh.side_arg_value
       ~Tetmesh.side_count
+      ~Tetmesh.side_facet_incidence
       ~Tetmesh.side_index_arg_value
       ~Tetmesh.side_inner_inverse_deformation_gradient
       ~Tetmesh.side_measure
@@ -44,7 +41,6 @@
       ~Tetmesh.vertex_count
    
    
-
    
    
    .. rubric:: Attributes

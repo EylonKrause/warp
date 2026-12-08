@@ -4,18 +4,14 @@
 .. currentmodule:: warp.sparse
 
 .. autoclass:: BsrMatrix
-
    
-   .. automethod:: __init__
-
    
    .. rubric:: Methods
 
    .. autosummary::
    
-      ~BsrMatrix.__init__
       ~BsrMatrix.clear_status
-      ~BsrMatrix.copy_nnz_async
+      ~BsrMatrix.mean_row_count_sync
       ~BsrMatrix.nnz_sync
       ~BsrMatrix.notify_nnz_changed
       ~BsrMatrix.status_message
@@ -24,7 +20,6 @@
       ~BsrMatrix.uncompress_rows
    
    
-
    
    
    .. rubric:: Attributes

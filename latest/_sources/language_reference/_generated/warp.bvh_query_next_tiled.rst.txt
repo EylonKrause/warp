@@ -1,24 +1,23 @@
 ﻿warp.bvh\_query\_next\_tiled
 ============================
 
-.. function:: warp._src.lang.bvh_query_next_tiled(query: BvhQueryTiled) -> Tile[int32, tuple[int]]
+.. currentmodule:: warp._src.lang
 
-   .. hlist::
-      :columns: 8
+.. function:: bvh_query_next_tiled(query: BvhQueryTiled) -> Tile[int32, tuple[int]]
 
-      * Kernel
+   .. wp-function-tags::
+      :kernel: true
+      :python: false
+      :differentiable: false
 
-   Move to the next bound in a thread-block parallel BVH query and return results as a tile.
+   Advance a thread-block parallel BVH query and return the next batch of results as a tile.
    
-   Each thread in the block receives one result index in the returned tile, or -1 if no result for that thread.
-   The function returns a register tile of shape ``(block_dim,)`` containing the result indices.
+   Alias for :func:`~warp.tile_bvh_query_next`; see that function for usage details and
+   an example.
    
-   To check if any results were found, check if any element in the tile is >= 0.
+   :param query: A thread-block BVH query.
    
-   :param query: The thread-block BVH query object
+   :returns: A register tile with one result index per thread. Test each index for ``>= 0``.
    
-   :returns:
-   
-             A register tile of shape ``(block_dim,)`` with dtype int, where each element contains
-                 the result index for that thread (-1 if no result)
-   
+   .. deprecated:: 1.18
+       Use :func:`~warp.tile_bvh_query_next` instead.

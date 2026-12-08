@@ -4,16 +4,12 @@
 .. currentmodule:: warp.fem
 
 .. autoclass:: Grid3D
-
    
-   .. automethod:: __init__
-
    
    .. rubric:: Methods
 
    .. autosummary::
    
-      ~Grid3D.__init__
       ~Grid3D.boundary_side_count
       ~Grid3D.build_bvh
       ~Grid3D.bvh_id
@@ -31,13 +27,13 @@
       ~Grid3D.reference_side
       ~Grid3D.side_arg_value
       ~Grid3D.side_count
+      ~Grid3D.side_facet_incidence
       ~Grid3D.side_index_arg_value
       ~Grid3D.supports_cell_lookup
       ~Grid3D.update_bvh
       ~Grid3D.vertex_count
    
    
-
    
    
    .. rubric:: Attributes

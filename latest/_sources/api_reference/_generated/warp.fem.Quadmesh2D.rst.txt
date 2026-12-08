@@ -4,16 +4,12 @@
 .. currentmodule:: warp.fem
 
 .. autoclass:: Quadmesh2D
-
    
-   .. automethod:: __init__
-
    
    .. rubric:: Methods
 
    .. autosummary::
    
-      ~Quadmesh2D.__init__
       ~Quadmesh2D.boundary_side_count
       ~Quadmesh2D.build_bvh
       ~Quadmesh2D.bvh_id
@@ -35,6 +31,7 @@
       ~Quadmesh2D.reference_side
       ~Quadmesh2D.side_arg_value
       ~Quadmesh2D.side_count
+      ~Quadmesh2D.side_facet_incidence
       ~Quadmesh2D.side_index_arg_value
       ~Quadmesh2D.side_inner_inverse_deformation_gradient
       ~Quadmesh2D.side_measure
@@ -47,7 +44,6 @@
       ~Quadmesh2D.vertex_count
    
    
-
    
    
    .. rubric:: Attributes

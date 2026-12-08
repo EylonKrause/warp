@@ -4,16 +4,12 @@
 .. currentmodule:: warp.fem
 
 .. autoclass:: Trimesh2D
-
    
-   .. automethod:: __init__
-
    
    .. rubric:: Methods
 
    .. autosummary::
    
-      ~Trimesh2D.__init__
       ~Trimesh2D.boundary_side_count
       ~Trimesh2D.build_bvh
       ~Trimesh2D.bvh_id
@@ -33,6 +29,7 @@
       ~Trimesh2D.reference_side
       ~Trimesh2D.side_arg_value
       ~Trimesh2D.side_count
+      ~Trimesh2D.side_facet_incidence
       ~Trimesh2D.side_index_arg_value
       ~Trimesh2D.side_inner_inverse_deformation_gradient
       ~Trimesh2D.side_measure
@@ -45,7 +42,6 @@
       ~Trimesh2D.vertex_count
    
    
-
    
    
    .. rubric:: Attributes

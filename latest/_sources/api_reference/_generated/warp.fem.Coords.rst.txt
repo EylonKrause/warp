@@ -5,21 +5,19 @@
 
 .. autoclass:: Coords
 
-   
-   .. automethod:: __init__
+   Type representing element coordinates at fp32 precision. See also :data:`Coords_f64`.
 
+   
    
    .. rubric:: Methods
 
    .. autosummary::
    
-      ~Coords.__init__
       ~Coords.from_ptr
       ~Coords.scalar_export
       ~Coords.scalar_import
    
    
-
    
    
    
